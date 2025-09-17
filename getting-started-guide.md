@@ -1,7 +1,3 @@
-Perfect — adding an `attachments/` folder is a good move. Since you also want the **Getting Started Guide** to walk people through Obsidian setup (core plugins, where to find them, and default locations for new notes/attachments), here’s a polished rewrite:
-
----
-
 # Getting Started
 
 A quick guide to setting up and using your PARA Vault effectively.
